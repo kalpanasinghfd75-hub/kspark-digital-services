@@ -217,8 +217,8 @@ html { scroll-padding-top:70px; overflow-x:clip; }
 .ugc-feature,.partner,.industries,.faq { padding-block:var(--section-space); }
 .services-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:12px; }
 .service-card { display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); align-items:stretch; min-width:0; min-height:0; border-radius:13px; }
-.service-visual { min-width:0; min-height:0; height:148px; }
-.service-visual>:not(.visual-index) { filter:hue-rotate(160deg) saturate(1.06); }
+.service-visual { min-width:0; min-height:0; height:148px; scale:.85; }
+.service-visual>:not(.visual-index) { scale:.96; filter:hue-rotate(160deg) saturate(1.06); }
 .visual-index { bottom:10px; left:12px; font-size:7px; }
 .service-body { min-width:0; padding:16px 18px; }
 .service-kicker { font-size:8px; }
